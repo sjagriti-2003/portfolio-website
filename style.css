@@ -1,0 +1,60 @@
+
+body{
+font-family: Arial;
+margin:0;
+text-align:center;
+background-color: #D2C4B4;
+}
+
+header{
+background:#4E8D9C;
+color:white;
+padding:20px;
+}
+
+nav{
+background:#81A6C6;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.profile-pic{
+width:200px;
+height:200px;
+border-radius:50%;   /* photo round ho jayegi */
+object-fit:cover;
+margin-top:20px;
+}
+
+#skills li{
+    margin: 10px;
+}
+
+#projects a{
+text-decoration: none;   
+color: black;
+margin: 10px;            /* links ke beech space */
+display: block;   /* ek line me n  aayenge */
+font-size: 18px;
+}
+
+#projects a:hover{
+color: blue;            
+}
+
+section{
+padding:30px;
+}
+
+button{
+padding:10px 20px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+}
